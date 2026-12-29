@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-12-29
+
+### Changed
+- Supports Laravel 9, 10, 11, 12 and 13 (`laravel/framework: ^9.0|^10.0|^11.0|^12.0|^13.0`). No source change was needed: the suite (36 tests) passes unchanged on Laravel 9.52/PHP 8.1, 10.50/PHP 8.1, 11.57/PHP 8.2, 12.78/PHP 8.4 and 13.49/PHP 8.4.
+- Released as a major version so projects pinned to `^1.0` keep Laravel 9 behaviour and dependency resolution; v1.x stays on Laravel 9.
+- Development dependencies widened to match: `orchestra/testbench ^7.0` to `^11.0`, `phpunit/phpunit ^9.5` to `^12.0`; the `symfony/* 6.0.*` pins are removed.
+- `phpunit.xml` no longer forces a coverage report on every run. PHPUnit 10+ runs no tests when coverage is configured without a driver; use `--coverage-text` when you want coverage.
+- `composer.lock` is no longer committed. It is a library: consumers never use it, and the old lock pinned Laravel 9.
+
 ## [1.1.0] - 2026-03-05
 
 ### Added
