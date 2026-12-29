@@ -25,8 +25,8 @@ An automated, code-first OpenAPI specification generator for Laravel. This packa
 
 ## Requirements
 
-- PHP: `^8.0.2`
-- Laravel: `^9.0`
+- PHP: `^8.0.2` (and whatever your Laravel version requires: 8.1+ for Laravel 10, 8.2+ for 11 and 12, 8.3+ for 13)
+- Laravel: `^9.0|^10.0|^11.0|^12.0|^13.0` from v2.0.0; v1.x supports Laravel 9 only
 - `darkaonline/l5-swagger`: `^8.0`
 
 ## Installation
